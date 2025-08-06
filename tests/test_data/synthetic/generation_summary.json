@@ -1,0 +1,23 @@
+{
+  "generation_date": "2025-07-28T11:52:53.736061",
+  "date_range": "2024-01-01 to 2024-06-30",
+  "files_created": [
+    "checking_account_a.csv",
+    "checking_account_b.csv",
+    "credit_card_a.csv",
+    "credit_card_b.csv",
+    "vendor_transactions.csv"
+  ],
+  "total_transactions": 289,
+  "payee_groups_included": [
+    "telecom",
+    "coffee",
+    "gas",
+    "grocery",
+    "restaurants",
+    "online",
+    "utilities",
+    "financial"
+  ],
+  "potential_duplicates_added": 6
+}

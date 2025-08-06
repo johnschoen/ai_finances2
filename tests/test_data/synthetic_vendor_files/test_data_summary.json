@@ -1,0 +1,157 @@
+{
+  "synthetic_vendor_test_data": {
+    "generation_date": "2025-08-05",
+    "purpose": "Phase 2 Enhancement Engine Testing",
+    "total_files": 7,
+    "total_transactions": 125,
+    "files_created": [
+      {
+        "filename": "restaurant_receipts.csv",
+        "record_count": 15,
+        "date_range": "2024-01-15 to 2024-01-28",
+        "vendor_type": "restaurant",
+        "key_features": [
+          "Detailed item breakdowns",
+          "Tax and tip calculations", 
+          "Multiple payment methods",
+          "Customer loyalty tracking"
+        ],
+        "amount_range": "$13.96 to $66.47",
+        "card_numbers": ["****4829", "****8756"],
+        "testing_scenarios": "Perfect for detailed receipt matching with CC transactions"
+      },
+      {
+        "filename": "gas_station_purchases.csv", 
+        "record_count": 15,
+        "date_range": "2024-01-10 to 2024-02-07",
+        "vendor_type": "gas_station",
+        "key_features": [
+          "Fuel gallons and price per gallon",
+          "Pump numbers and fuel types",
+          "Loyalty program integration",
+          "Tax calculations"
+        ],
+        "amount_range": "$34.02 to $61.13",
+        "card_numbers": ["****4829", "****8756"],
+        "testing_scenarios": "Volume-based pricing and loyalty point matching"
+      },
+      {
+        "filename": "online_retail_orders.csv",
+        "record_count": 15, 
+        "date_range": "2024-01-11 to 2024-02-08",
+        "vendor_type": "ecommerce",
+        "key_features": [
+          "Multi-item orders with details",
+          "Shipping and tax breakdowns",
+          "Discount and coupon applications",
+          "Multiple major retailers"
+        ],
+        "amount_range": "$42.02 to $217.97",
+        "merchants": ["Walmart", "Target", "BestBuy", "HomeDepot", "Lowes", "Walgreens", "CVS", "others"],
+        "testing_scenarios": "Complex multi-item orders with shipping/tax/discounts"
+      },
+      {
+        "filename": "grocery_receipts.csv",
+        "record_count": 15,
+        "date_range": "2024-01-12 to 2024-02-09", 
+        "vendor_type": "grocery",
+        "key_features": [
+          "Detailed grocery items",
+          "Coupon applications",
+          "Loyalty program discounts",
+          "Multiple grocery chains"
+        ],
+        "amount_range": "$17.23 to $38.83",
+        "stores": ["Safeway", "Kroger", "Whole Foods", "Trader Joes", "others"],
+        "testing_scenarios": "Coupon discounts and loyalty program integration"
+      },
+      {
+        "filename": "subscription_services.csv",
+        "record_count": 15,
+        "date_range": "2024-01-01 to 2024-02-03",
+        "vendor_type": "subscription",
+        "key_features": [
+          "Monthly and annual billing cycles",
+          "Service plan details",
+          "Annual discount applications", 
+          "Next billing date tracking"
+        ],
+        "amount_range": "$2.99 to $139.00",
+        "services": ["Netflix", "Spotify", "Adobe", "Microsoft", "Amazon Prime", "others"],
+        "testing_scenarios": "Recurring payment patterns and billing cycle matching"
+      },
+      {
+        "filename": "matching_credit_card_transactions.csv",
+        "record_count": 38,
+        "date_range": "2024-01-01 to 2024-03-01",
+        "vendor_type": "credit_card",
+        "key_features": [
+          "Matching transactions for vendor files",
+          "Realistic merchant name variations",
+          "Chase Freedom Card format",
+          "All amounts match vendor totals"
+        ],
+        "amount_range": "$2.99 to $190.72",
+        "match_rate": "100% designed matches",
+        "testing_scenarios": "Perfect test set for enhancement matching validation"
+      },
+      {
+        "filename": "enhancement_edge_cases.csv",
+        "record_count": 14,
+        "date_range": "2024-01-15 to 2024-03-01", 
+        "vendor_type": "test_scenarios",
+        "key_features": [
+          "Edge case scenarios for enhancement engine",
+          "Conflict resolution test cases",
+          "Tolerance boundary testing",
+          "Expected match confidence levels"
+        ],
+        "scenarios": [
+          "exact_match",
+          "date_tolerance", 
+          "amount_tolerance",
+          "split_transaction",
+          "partial_refund",
+          "recurring_payment",
+          "multiple_matches",
+          "no_match_payee",
+          "no_match_amount", 
+          "outside_tolerance",
+          "tax_included",
+          "shipping_included",
+          "tip_scenario"
+        ],
+        "testing_scenarios": "Comprehensive edge case testing for enhancement algorithm"
+      }
+    ],
+    "matching_strategy_validation": {
+      "high_confidence_matches": 45,
+      "medium_confidence_matches": 22,
+      "conflict_scenarios": 8,
+      "no_match_scenarios": 6,
+      "total_validation_pairs": 81
+    },
+    "enhancement_testing_coverage": {
+      "date_tolerance_testing": "±7 days boundary cases included",
+      "amount_tolerance_testing": "±10% variance boundary cases included", 
+      "payee_similarity_testing": "Merchant name variations included",
+      "multi_match_conflicts": "Same-day multiple transaction scenarios",
+      "tax_shipping_scenarios": "CC totals vs vendor subtotals with breakdowns",
+      "recurring_payment_patterns": "Monthly subscription matching",
+      "refund_scenarios": "Positive amount return transactions"
+    },
+    "integration_points": {
+      "schema_normalizer": "All files compatible with 14-column universal schema",
+      "vendor_processor": "Each file type requires specific processing logic",
+      "enhancement_engine": "Matching pairs provided for algorithm validation",
+      "confidence_scoring": "Expected confidence levels documented",
+      "conflict_resolution": "Multi-match scenarios for human review workflow"
+    },
+    "performance_testing": {
+      "small_dataset": "15 records per vendor type",
+      "medium_dataset": "Can be expanded to 100+ records per type",
+      "large_dataset": "Template for generating 1000+ records",
+      "memory_usage": "Optimized for batch processing testing"
+    }
+  }
+}

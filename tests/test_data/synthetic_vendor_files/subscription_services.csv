@@ -1,0 +1,16 @@
+service_id,billing_date,company,service_name,plan_type,monthly_fee,annual_discount,total_charged,payment_method,account_email,next_billing_date
+SUB_001,2024-01-01,Netflix,Netflix Premium,Monthly,15.99,0.00,15.99,Visa ****4829,entertainment@email.com,2024-02-01
+SUB_002,2024-01-03,Spotify,Spotify Premium Family,Monthly,15.99,0.00,15.99,MasterCard ****8756,music@gmail.com,2024-02-03
+SUB_003,2024-01-05,Adobe,Creative Cloud All Apps,Monthly,54.99,0.00,54.99,Visa ****4829,creative@yahoo.com,2024-02-05
+SUB_004,2024-01-07,Microsoft,Microsoft 365 Family,Annual,99.99,20.00,79.99,MasterCard ****8756,office@hotmail.com,2025-01-07
+SUB_005,2024-01-10,Amazon,Amazon Prime,Annual,139.00,0.00,139.00,Visa ****4829,shopping@outlook.com,2025-01-10
+SUB_006,2024-01-12,Disney,Disney+ Bundle,Monthly,19.99,0.00,19.99,MasterCard ****8756,family@gmail.com,2024-02-12
+SUB_007,2024-01-15,Apple,Apple One Family,Monthly,22.95,0.00,22.95,Visa ****4829,apple@icloud.com,2024-02-15
+SUB_008,2024-01-18,Google,Google One 200GB,Monthly,2.99,0.00,2.99,MasterCard ****8756,storage@gmail.com,2024-02-18
+SUB_009,2024-01-20,Dropbox,Dropbox Plus,Annual,119.88,24.00,95.88,Visa ****4829,backup@email.com,2025-01-20
+SUB_010,2024-01-22,LinkedIn,LinkedIn Premium,Monthly,29.99,0.00,29.99,MasterCard ****8756,professional@linkedin.com,2024-02-22
+SUB_011,2024-01-25,Zoom,Zoom Pro,Monthly,14.99,0.00,14.99,Visa ****4829,meetings@work.com,2024-02-25
+SUB_012,2024-01-28,Canva,Canva Pro,Annual,119.99,40.00,79.99,MasterCard ****8756,design@creative.com,2025-01-28
+SUB_013,2024-01-30,GitHub,GitHub Pro,Monthly,4.00,0.00,4.00,Visa ****4829,developer@code.com,2024-02-29
+SUB_014,2024-02-01,Figma,Figma Professional,Monthly,12.00,0.00,12.00,MasterCard ****8756,design@team.com,2024-03-01
+SUB_015,2024-02-03,Slack,Slack Pro,Monthly,7.25,0.00,7.25,Visa ****4829,communication@company.com,2024-03-03

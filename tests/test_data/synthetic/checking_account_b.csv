@@ -1,0 +1,61 @@
+trans_date,merchant,net_amount,acct
+01/13/2024,ACME CORPORATION PAYROLL,3171.28,Checking Account
+01/26/2024,Gas Utility Co,-154.8,Checking Account
+01/24/2024,T Mobile,-81.97,Checking Account
+01/02/2024,Chevron,-69.88,Checking Account
+01/02/2024,KROGER #321,-112.88,Checking Account
+01/06/2024,Unknown misc,-21.78,Checking Account
+01/03/2024,Unknown misc,-256.15,Checking Account
+01/20/2024,WALMART,-99.51,Checking Account
+01/08/2024,Unknown misc,-175.78,Checking Account
+01/20/2024,Walmart Store,-133.75,Checking Account
+02/19/2024,ACME CORPORATION PAYROLL,3531.9,Checking Account
+02/09/2024,Power & Light Co,-124.38,Checking Account
+02/13/2024,AT & T,-95.58,Checking Account
+02/15/2024,Kroger,-54.89,Checking Account
+02/17/2024,EXXON,-81.0,Checking Account
+02/08/2024,Target Store T-1234,-66.3,Checking Account
+02/23/2024,Unknown misc,-94.24,Checking Account
+02/01/2024,Unknown misc,-202.02,Checking Account
+02/10/2024,Unknown misc,-279.87,Checking Account
+03/04/2024,ACME CORPORATION PAYROLL,4114.5,Checking Account
+03/05/2024,Gas Company,-231.8,Checking Account
+03/24/2024,T-MOBILE USA,-87.26,Checking Account
+03/23/2024,EXXON,-66.25,Checking Account
+03/17/2024,Chipotle #456,-59.98,Checking Account
+03/03/2024,KROGER #321,-156.96,Checking Account
+03/01/2024,TARGET CORP,-131.01,Checking Account
+03/06/2024,OLIVE GARDEN ITALIAN,-41.24,Checking Account
+03/18/2024,Starbucks,-3.9,Checking Account
+03/18/2024,SHELL #123,-59.95,Checking Account
+03/14/2024,Shell Gas Station,-43.5,Checking Account
+04/29/2024,ACME CORPORATION PAYROLL,4106.32,Checking Account
+04/28/2024,Power & Light Co,-119.66,Checking Account
+04/08/2024,T-Mobile,-90.92,Checking Account
+04/20/2024,Peets Coffee,-14.11,Checking Account
+04/28/2024,Shell,-77.88,Checking Account
+04/06/2024,Kroger Grocery,-150.62,Checking Account
+04/26/2024,Peet's Coffee & Tea,-12.73,Checking Account
+04/06/2024,Olive Garden,-32.27,Checking Account
+04/28/2024,TARGET CORP,-71.94,Checking Account
+04/12/2024,DUNKIN',-5.68,Checking Account
+04/13/2024,ExxonMobil,-76.86,Checking Account
+05/25/2024,ACME CORPORATION PAYROLL,3190.77,Checking Account
+05/21/2024,Water Service,-197.12,Checking Account
+05/27/2024,TMOBILE,-117.27,Checking Account
+05/06/2024,OLIVE GARDEN ITALIAN,-14.03,Checking Account
+05/14/2024,Unknown misc,-106.98,Checking Account
+05/14/2024,OG Restaurant,-18.13,Checking Account
+05/07/2024,Unknown misc,-80.14,Checking Account
+05/01/2024,Peet's Coffee & Tea,-11.24,Checking Account
+05/12/2024,Exxon Mobil,-81.93,Checking Account
+06/30/2024,ACME CORPORATION PAYROLL,3262.28,Checking Account
+06/11/2024,Water Department,-203.76,Checking Account
+06/10/2024,TMOBILE,-105.01,Checking Account
+06/23/2024,DUNKIN',-5.3,Checking Account
+06/22/2024,Peets Coffee,-10.39,Checking Account
+06/13/2024,Olive Garden,-28.11,Checking Account
+06/14/2024,Chevron Gas,-52.9,Checking Account
+06/22/2024,SBUX Store,-12.52,Checking Account
+06/22/2024,SHELL #123,-55.93,Checking Account
+06/11/2024,Unknown misc,-32.55,Checking Account

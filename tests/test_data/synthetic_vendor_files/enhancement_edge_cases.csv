@@ -1,0 +1,15 @@
+scenario_type,cc_date,cc_description,cc_amount,vendor_date,vendor_description,vendor_amount,expected_match,notes
+exact_match,2024-01-15,AMAZON.COM,-89.99,2024-01-15,Amazon Order #D01-123456,89.99,high_confidence,Perfect date and amount match
+date_tolerance,2024-01-15,COSTCO WHOLESALE,-156.78,2024-01-17,Costco Receipt #789012,156.78,medium_confidence,2 days apart within tolerance
+amount_tolerance,2024-01-20,TARGET STORE,-45.67,2024-01-20,Target Receipt,46.12,medium_confidence,1% amount difference within tolerance
+split_transaction,2024-01-25,RESTAURANT BILL,-87.50,2024-01-25,Dinner Receipt Items,87.50,high_confidence,Single CC charge matches detailed receipt
+partial_refund,2024-02-01,WALMART.COM REFUND,25.99,2024-02-01,Walmart Return Receipt,25.99,high_confidence,Refund transaction matching
+recurring_payment,2024-01-01,NETFLIX MONTHLY,-15.99,2024-01-01,Netflix Premium Subscription,15.99,high_confidence,Monthly subscription charge
+multiple_matches,2024-01-30,STARBUCKS,-8.45,2024-01-30,Starbucks Receipt A,8.45,conflict,Multiple Starbucks purchases same day
+multiple_matches,2024-01-30,STARBUCKS,-8.45,2024-01-30,Starbucks Receipt B,8.47,conflict,Different amounts same merchant same day
+no_match_payee,2024-02-05,RANDOM MERCHANT,-34.56,2024-02-05,Different Vendor Receipt,34.56,no_match,Same amount/date different payees
+no_match_amount,2024-02-10,GROCERY STORE,-67.89,2024-02-10,Grocery Store Receipt,45.23,no_match,Same payee/date different amounts
+outside_tolerance,2024-02-15,GAS STATION,-42.33,2024-02-25,Gas Station Receipt,42.33,no_match,10 days apart exceeds tolerance
+tax_included,2024-02-20,ONLINE PURCHASE,-108.75,2024-02-20,Online Order Subtotal,99.75,high_confidence,CC total includes tax vendor shows subtotal+tax
+shipping_included,2024-02-25,ECOMMERCE STORE,-67.98,2024-02-25,Online Order Items+Shipping,67.98,high_confidence,CC total includes shipping
+tip_scenario,2024-03-01,RESTAURANT CHARGE,-45.67,2024-03-01,Restaurant Bill+Tip,45.67,high_confidence,CC includes tip vendor shows breakdown

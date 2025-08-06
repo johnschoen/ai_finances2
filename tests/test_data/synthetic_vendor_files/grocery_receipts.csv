@@ -1,0 +1,16 @@
+receipt_id,date,store_name,items_purchased,subtotal,coupons,tax,total,card_number,loyalty_id,store_location
+GRO_001,2024-01-12,Safeway,"Milk $4.99; Bread $2.99; Eggs $3.49; Banana $1.99; Chicken Breast $8.99",22.45,1.50,1.80,22.75,****4829,SAFE_7392,1500 Market Street
+GRO_002,2024-01-14,Kroger,"Ground Beef $6.99; Pasta $1.99; Tomato Sauce $2.49; Cheese $4.99; Lettuce $2.99",19.45,0.00,1.56,21.01,****8756,KROG_2841,2800 Oak Boulevard  
+GRO_003,2024-01-16,Whole Foods,"Organic Spinach $3.99; Quinoa $5.99; Avocado $2.99; Salmon $12.99; Blueberries $4.99",30.95,0.00,2.79,33.74,****4829,WF_5629,900 Green Valley Road
+GRO_004,2024-01-18,Trader Joes,"Everything Bagels $2.99; Almond Butter $7.99; Frozen Berries $3.99; Greek Yogurt $4.99; Honey $4.99",24.95,0.00,2.25,27.20,****8756,TJ_9384,1200 University Avenue
+GRO_005,2024-01-20,Giant Eagle,"Apples $3.99; Peanut Butter $4.99; Oatmeal $3.99; Orange Juice $3.99; Turkey Slices $6.99",23.95,2.00,1.76,23.71,****4829,GE_6754,3400 Liberty Street
+GRO_006,2024-01-22,Stop & Shop,"Cereal $4.99; Yogurt $5.99; Crackers $3.99; Soup $2.99; Frozen Pizza $5.99",23.95,1.00,1.84,24.79,****8756,SS_8521,5600 Highland Avenue
+GRO_007,2024-01-24,H-E-B,"Tortillas $2.99; Black Beans $1.99; Salsa $3.99; Limes $1.99; Ground Turkey $7.99",18.95,0.00,1.52,20.47,****4829,HEB_4637,7800 Ranch Road
+GRO_008,2024-01-26,Publix,"Ice Cream $4.99; Cookies $3.99; Strawberries $3.99; Cream Cheese $2.99; Bagels $2.99",18.95,1.50,1.39,18.84,****8756,PUB_9876,4200 Sunshine Boulevard
+GRO_009,2024-01-28,Wegmans,"Steak $14.99; Potatoes $2.99; Asparagus $3.99; Wine $12.99; Garlic $0.99",35.95,0.00,2.88,38.83,****4829,WEG_1234,6000 Canal Street
+GRO_010,2024-01-30,Food Lion,"Rice $2.99; Chicken Thighs $4.99; Onions $1.99; Carrots $2.99; Broccoli $2.99",15.95,0.00,1.28,17.23,****8756,FL_5678,8400 Pine Ridge Road
+GRO_011,2024-02-01,Albertsons,"Shrimp $9.99; Pasta $2.99; Olive Oil $5.99; Parmesan $4.99; Basil $2.99",26.95,2.50,1.96,26.41,****4829,ALB_9012,2100 Desert Valley Drive
+GRO_012,2024-02-03,Meijer,"Pork Chops $7.99; Sweet Potatoes $2.99; Green Beans $2.99; Butter $3.99; Salt $1.99",19.95,1.00,1.52,20.47,****8756,MEI_3456,3700 Lakeside Boulevard
+GRO_013,2024-02-05,Harris Teeter,"Cod Fish $11.99; Lemon $1.99; Dill $2.99; Capers $3.99; White Wine $9.99",30.95,0.00,2.79,33.74,****4829,HT_7890,5300 Coastal Highway
+GRO_014,2024-02-07,Fresh Market,"Lamb Chops $16.99; Rosemary $2.99; Red Potatoes $2.99; Mint $2.99; Olive Tapenade $4.99",30.95,0.00,2.79,33.74,****8756,FM_2345,7100 Mountain View Road
+GRO_015,2024-02-09,Sprouts,"Kale $2.99; Cashews $6.99; Coconut Water $3.99; Chia Seeds $5.99; Kombucha $4.99",24.95,3.00,1.76,23.71,****4829,SPR_6789,4900 Wellness Way
